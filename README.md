@@ -2,6 +2,10 @@
 
 A food delivery marketplace for Aba and Umuahia, Abia State, Nigeria. Restaurants own their riders — AbiaEats handles discovery, ordering, and payments.
 
+## Portfolio
+
+Built by [Ifedayo Idowu](https://ifedayo-idowu.pages.dev/), DevOps engineer and web developer. Read the [AbiaEats case study](https://ifedayo-idowu.pages.dev/case-studies/abiaeats/).
+
 ## Overview
 
 AbiaEats is a marketplace-model food delivery platform where restaurants list their menus, customers place orders, and restaurant-owned riders handle fulfillment. Payments flow through Paystack with a transfer-first model — restaurants receive funds before delivery is confirmed.
